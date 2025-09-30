@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contatos</title>
+  <link rel="stylesheet" href="src/css/imports.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+         
+        <nav id="navbar">
+            <ul id="nav_list">
+                <li class="nav-item"><a href="index.html" class="nav-link">Início</a></li>
+                <li class="nav-item"><a href="sobre.html" class="nav-link">sobre</a></li>
+                <li class="nav-item"><a href="experiencias.html" class="nav-link active">Experências</a></li>
+                <li class="nav-item"><a href="contato.html" class="nav-link">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-title">
+        <h2>Contatos</h2>
+        <h1>Fale diretamente comigo!</h1>
+    </section>
+
+    <main class="main_container">
+        <!-- CONTATOS -->
+        <section id="contacts_container">
+            <h3>Entre em contato</h3>
+            <div id="cards_container">
+                <a href="tel:+5591987450009" target="_blank" class="contact-card phone">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div class="card-infos">
+                        <p>Telefone</p>
+                        <span>(91) 98745-0009</span>
+                    </div>
+                </a>
+
+                <a href="#" target="_blank" class="contact-card location">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <div class="card-infos">
+                        <p>Endereço</p>
+                        <span>Castanhal - PA</span>
+                    </div>
+                </a>
+
+                <a href="mailto:martinsizaac@gmail.com" target="_blank" class="contact-card email">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <div class="card-infos">
+                        <p>E-mail</p>
+                        <span>izaacmartinss2@gmail.com</span>
+                    </div>
+                </a>
+
+                <a href="https://api.whatsapp.com/send?phone=5591987450009" target="_blank" class="contact-card whatsapp">
+                    <div class="card-icon">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <div class="card-infos">
+                        <p>WhatsApp</p>
+                        <span>(91) 98745-0009</span>
+                    </div>
+                </a>
+            </div>
+
+            <h4>Me siga nas redes sociais</h4>
+            <div id="social_media_icons">
+                <a href="https://github.com/izaac-Martins" class="icon-link github" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/izaac-martins-19730a289/" class="icon-link linkedin"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/izaac_martinss?igsh=aG0zZGxiMXlrM290" class="icon-link instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </section>
+        
+        <div id="particles-js"></div>  
+        <!--  FORM  -->
+        <section id="contact_form_container">
+            <h3>Contatar</h3>
+            <form method="post" id="contact_form">
+                <div class="input-group">
+                    <label for="name">Nome</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="subject">Assunto</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="message">Mensagem</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <button type="submit">Enviar mensagem</button>
+            </form>
+        </section>
+        
+    </main>
+
+    <footer>
+        <div id="footer_link_content">
+            <ul class="footer-list">
+                <li><h3 class="list-title">Siga-me para acompanhar</h3></li>
+                <li><a href="#" class="footer-link">Tecnologia</a></li>
+                <li><a href="#" class="footer-link">Programação</a></li>
+                <li><a href="#" class="footer-link">Projetos</a></li>
+            </ul>
+          
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  
+  <script>
+    particlesJS.load('particles-js', 'particles.json', function() {
+      console.log('Particles.js carregado com sucesso!');
+    });
+  </script>
+</body>
+</html>
